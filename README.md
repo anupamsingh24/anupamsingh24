@@ -59,10 +59,11 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anupamsingh24&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://raw.githubusercontent.com/anupamsingh24/github-stats/master/generated/overview.svg" alt="GitHub Stats" height="165" />
+  <img src="https://raw.githubusercontent.com/anupamsingh24/github-stats/master/generated/languages.svg" alt="Top Languages" height="165" />
 </div>
 
 ---
